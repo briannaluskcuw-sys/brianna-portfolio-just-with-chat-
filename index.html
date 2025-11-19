@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brianna's Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold text-gray-900">Brianna's Designs</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#portfolio" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Portfolio</a>
+                <a href="#about" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">About</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Contact</a>
+            </nav>
+            <button id="menu-button" class="md:hidden text-gray-600 hover:text-gray-900 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <a href="#portfolio" class="block py-2 px-6 text-gray-600 hover:bg-gray-100 transition-colors duration-300">Portfolio</a>
+            <a href="#about" class="block py-2 px-6 text-gray-600 hover:bg-gray-100 transition-colors duration-300">About</a>
+            <a href="#contact" class="block py-2 px-6 text-gray-600 hover:bg-gray-100 transition-colors duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section class="text-center py-20 bg-white rounded-xl shadow-md mb-12">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-4">Crafting Visual Stories</h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Hi, I'm Brianna. A graphic designer with a passion for creating bold and meaningful visual identities.
+            </p>
+            <a href="#portfolio" class="bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-700 transition-colors duration-300">
+                View My Work
+            </a>
+        </section>
+
+        <!-- Portfolio Grid -->
+        <section id="portfolio" class="py-12">
+            <h2 class="text-3xl font-bold text-center mb-10">Featured Projects</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 group">
+                    <img src="images/Crafty%20Custard%20.png" alt="Project One" class="w-full h-auto rounded-t-xl object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2"> Crafty Custard Branding </h3>
+                        <p class="text-gray-600">
+                            Crafty Custard is a playful brand concept built around the idea that kids take charge of thier desert expirence  complete brand identity design for a modern coffee shop, including logo, packaging, and digital assets.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 group">
+                    <img src="images/monopoly.jpeg" alt="Project Two" class="w-full h-auto rounded-t-xl object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Monopoly Board Group Project </h3>
+                        <p class="text-gray-600">
+                              Reimaging the monopoly board through pictorial modernism through the redesigned board, property cards, & currency, creating a cohesive system that both educates and entertains.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 group">
+                    <img src="images/helvetica%20cover.jpg" 
+  alt="Project Three" 
+  class="w-full h-auto rounded-t-xl object-cover"
+/>
+
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Helvectica Type Specimen Book </h3>
+                        <p class="text-gray-600">
+                            This project challenged me to design a type specimen book. I organized into a cohesive, engaging, and visually balanced publication. 
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 group">
+<img 
+  src="images/educational%20poster.jpg" 
+  alt="Project Four" 
+  class="w-full h-auto rounded-t-xl object-cover"
+/>                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Educational Poster</h3>
+                        <p class="text-gray-600">
+                            This poster explores the legacies of Otl Aicher and Paul Rand, two influential figures in modern communication design.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 group">
+<img 
+  src="images/art%20deco%20logo.jpg" 
+  alt="Project Five" 
+  class="w-full h-auto rounded-t-xl object-cover"
+/>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Short Term idenity </h3>
+                        <p class="text-gray-600">
+                            A dynamic poster series created for a local music festival, capturing the energy of the event.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 group">
+                    <img src="images/Yellowstone%20.jpg" alt="Project Six" class="w-full h-auto rounded-t-xl object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Yellowstone Booklet</h3>
+                        <p class="text-gray-600">
+                            This project focused on designing a 16 page booklet that balances typography and imagery using a grid system. 
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-12">
+            <div class="flex flex-col lg:flex-row items-center bg-white rounded-xl shadow-md p-8 lg:p-12">
+                <img src="https://placehold.co/250x250/A0AEC0/FFFFFF?text=Brianna" alt="Brianna's Profile" class="w-48 h-48 rounded-full object-cover mb-8 lg:mb-0 lg:mr-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">About Me</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Hello! My name is Brianna, and I'm a graphic designer specializing in branding, web design, and print media. I believe that good design is more than just aesthetics—it's about solving problems and communicating a clear message.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        I enjoy collaborating with clients to bring their vision to life, turning ideas into powerful visual experiences. When I'm not designing, you can find me exploring new art exhibitions or hiking to find inspiration in nature.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-12">
+            <div class="bg-white rounded-xl shadow-md p-8 lg:p-12 text-center">
+                <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+                <p class="text-gray-700 mb-8 max-w-2xl mx-auto">
+                    I'm currently available for freelance projects. Whether you have a question or just want to say hi, feel free to reach out.
+                </p>
+                <form id="contact-form" class="max-w-xl mx-auto space-y-4">
+                    <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors duration-300">
+                    <input type="email" id="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors duration-300">
+                    <textarea id="message" rows="5" placeholder="Your Message" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors duration-300"></textarea>
+                    <button type="submit" class="bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-700 transition-colors duration-300">
+                        Send Message
+                    </button>
+                </form>
+                <div id="form-status" class="mt-4 text-sm font-semibold"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Brianna's Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
